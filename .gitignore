@@ -1,0 +1,19 @@
+# Môi trường ảo (Quan trọng nhất)
+.venv/
+venv/
+env/
+ENV/
+
+# Python rác
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+
+# IDE config
+.idea/
+.vscode/
+
+*.jpg
+*.png
